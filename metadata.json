@@ -1,0 +1,6 @@
+{
+  "name": "Mini Market 2D",
+  "description": "An interactive mini market tycoon game now featuring high-fidelity pseudo-3D meeple characters, volumetric shelves, and a thrilling shoplifter-catching mechanic!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
